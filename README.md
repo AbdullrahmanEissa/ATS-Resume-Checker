@@ -157,10 +157,12 @@ ats-resume-checker/
 ## 📸 Screenshots
 
 ### Main Interface
-![Upload Interface](screenshots/upload-interface.png)
+<img width="1867" height="909" alt="Capture1 1" src="https://github.com/user-attachments/assets/f5f614e6-71aa-4bbb-a124-4d3750847a74" />
+
 
 ### Analysis Results
-![Results Page](screenshots/results-page.png)
+<img width="1696" height="909" alt="Capture1 2" src="https://github.com/user-attachments/assets/454e7da0-1cb8-44f9-98f4-16e465192729" />
+
 
 *Screenshots showcase the clean, modern UI with real-time analysis feedback*
 
@@ -228,7 +230,7 @@ This project is licensed under the GPL License - see below for details:
 ```
 MIT License
 
-Copyright (c) 2025 Your Name
+Copyright (c) 2025 AbdullrahmanEissa
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
