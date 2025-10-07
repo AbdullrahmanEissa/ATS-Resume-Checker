@@ -216,14 +216,14 @@ Contributions are what make the open-source community such an amazing place to l
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- GitHub: https://github.com/AbdullrahmanEissa/
+- LinkedIn: https://www.linkedin.com/in/abdullrahman-eissa/
 
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License - see below for details:
+This project is licensed under the GPL License - see below for details:
 
 ```
 MIT License
